@@ -1,1 +1,1 @@
-# Laborat-rio-pr-tico-de-automa-o-de-testes-Web-e-API-com-Python-e-Playwright
+estudos-playwright-python
