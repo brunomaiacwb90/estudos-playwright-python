@@ -1,4 +1,4 @@
-from playwright.sync_api import Playwright, expect
+from playwright.sync_api import Page, expect
 
 def test_requisicao_veiculo_sem_cor_modelo (page:Page):
     # Dado que tenho uma requisição de compra de veículo preenchida apenas com o ano sem informar cor e modelo
